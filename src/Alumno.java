@@ -33,7 +33,6 @@ public class Alumno {
             suma += m.getNota();
         }
 
-        if (getMatriculas().size() == 0) return 0;
 
         return suma / getMatriculas().size();
     }
