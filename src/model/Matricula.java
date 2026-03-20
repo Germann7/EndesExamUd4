@@ -1,0 +1,62 @@
+package model;
+
+public class Matricula extends MatriculaSuperClase {
+    /**
+     * Encapsulacion y añado getters and setters
+     *
+     */
+    private Alumno alumno;
+    private Asignatura asignatura;
+    private Profesor profesor;
+    private double nota;
+
+    /**
+     *
+     * @param alumno
+     * @param asignatura
+     * @param profesor
+     * @param nota
+     */
+    public Matricula(Alumno alumno, Asignatura asignatura, Profesor profesor, double nota) {
+        this.setAlumno(alumno);
+        this.setAsignatura(asignatura);
+        this.setProfesor(profesor);
+        this.setNota(nota);
+    }
+
+    public Alumno getAlumno() {
+        return alumno;
+    }
+
+    public void setAlumno(Alumno alumno) {
+        this.alumno = alumno;
+    }
+
+    public Asignatura getAsignatura() {
+        return asignatura;
+    }
+
+    public void setAsignatura(Asignatura asignatura) {
+        this.asignatura = asignatura;
+    }
+
+    /**
+     *
+     * @return
+     */
+    public Profesor getProfesor() {
+        return profesor;
+    }
+
+    public void setProfesor(Profesor profesor) {
+        this.profesor = profesor;
+    }
+
+    public double getNota() {
+        return nota;
+    }
+
+    public void setNota(double nota) {
+        this.nota = nota;
+    }
+}
