@@ -1,3 +1,5 @@
+package model;
+
 public class MatriculaSuperClase {
     public void mostrar() {
         System.out.println(getAlumno().getNombre() + " - " +

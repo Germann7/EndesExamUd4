@@ -1,3 +1,5 @@
+package model;
+
 import java.util.ArrayList;
 
 public class Curso {
@@ -38,19 +40,19 @@ public class Curso {
 
     private void extracted2() {
         for (Alumno alumno : getAlumnos()) {
-            System.out.println("Alumno: " + alumno.getNombre());
+            System.out.println("model.Alumno: " + alumno.getNombre());
         }
     }
 
     private void extracted1() {
         for (Asignatura asignatura : getAsignaturas()) {
-            System.out.println("Asignatura: " + asignatura.getNombre());
+            System.out.println("model.Asignatura: " + asignatura.getNombre());
         }
     }
 
     private void extracted() {
         for (Profesor profesor : getProfesores()) {
-            System.out.println("Profesor: " + profesor.getNombre());
+            System.out.println("model.Profesor: " + profesor.getNombre());
         }
     }
 

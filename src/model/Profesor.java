@@ -1,3 +1,5 @@
+package model;
+
 public class Profesor extends ProfesorSuperClase {
 
     private String nombre;

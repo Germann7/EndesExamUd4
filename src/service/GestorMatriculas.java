@@ -1,6 +1,13 @@
+package service;
+
+import model.Alumno;
+import model.Asignatura;
+import model.Matricula;
+import model.Profesor;
+
 import java.util.ArrayList;
 
-public class GestorMatriculas implements GestorMatriculass{
+public class GestorMatriculas implements GestorMatriculass {
 
     public static final int APROBADO_JUSTO = 5;
     public static final int MAXIMA_NOTA = 10;

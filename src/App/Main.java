@@ -1,3 +1,10 @@
+package App;
+
+import model.Alumno;
+import model.Asignatura;
+import model.Profesor;
+import service.GestorMatriculas;
+
 public class Main {
 
     public static void main(String[] args) {
