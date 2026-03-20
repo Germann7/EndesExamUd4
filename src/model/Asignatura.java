@@ -1,7 +1,9 @@
 package model;
 
 public class Asignatura {
-
+    /**
+     * Encapsulacion añadiendo getters and setter
+     */
     private String nombre;
 
     public Asignatura(String nombre) {

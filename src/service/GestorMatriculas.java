@@ -8,16 +8,33 @@ import model.Profesor;
 import java.util.ArrayList;
 
 public class GestorMatriculas implements GestorMatriculass {
-
+    /**
+     * A los valores como por ejemplo 10 o 0 le hemos extraido una constante
+     *
+     */
     public static final int APROBADO_JUSTO = 5;
     public static final int MAXIMA_NOTA = 10;
     public static final int NOTA_MAS_BAJA = 0;
+    /**
+     * Hago encapsulación y añado getters and setters
+     */
     private ArrayList<Matricula> matriculas;
 
     public GestorMatriculas() {
         setMatriculas(new ArrayList<>());
     }
 
+    /**
+     *
+     * @param alumno
+     * @param asignatura
+     * @param profesor
+     * @param nota
+     */
+    /**
+     * Añado @Override para diferenciaer mejor y sea mas legible
+     *
+     */
     @Override
     public void crearMatricula(Alumno alumno, Asignatura asignatura, Profesor profesor, double nota) {
 

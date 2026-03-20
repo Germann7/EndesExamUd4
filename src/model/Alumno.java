@@ -3,7 +3,9 @@ package model;
 import java.util.ArrayList;
 
 public class Alumno{
-
+    /**
+     * Aqui hemos hecho una encapsulacion añadiendo get y setters
+     */
     private String nombre;
     private int edad;
     private ArrayList<Matricula> matriculas;

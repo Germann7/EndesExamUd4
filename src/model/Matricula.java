@@ -1,12 +1,22 @@
 package model;
 
 public class Matricula extends MatriculaSuperClase {
-
+    /**
+     * Encapsulacion y añado getters and setters
+     *
+     */
     private Alumno alumno;
     private Asignatura asignatura;
     private Profesor profesor;
     private double nota;
 
+    /**
+     *
+     * @param alumno
+     * @param asignatura
+     * @param profesor
+     * @param nota
+     */
     public Matricula(Alumno alumno, Asignatura asignatura, Profesor profesor, double nota) {
         this.setAlumno(alumno);
         this.setAsignatura(asignatura);
@@ -30,6 +40,10 @@ public class Matricula extends MatriculaSuperClase {
         this.asignatura = asignatura;
     }
 
+    /**
+     *
+     * @return
+     */
     public Profesor getProfesor() {
         return profesor;
     }

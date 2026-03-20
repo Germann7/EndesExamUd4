@@ -3,7 +3,9 @@ package model;
 import java.util.ArrayList;
 
 public class Curso {
-
+    /**
+     * Encapsualcion y añado getters and setters
+     */
     private String nombre;
     private ArrayList<Alumno> alumnos;
     private ArrayList<Asignatura> asignaturas;
@@ -28,6 +30,9 @@ public class Curso {
         getProfesores().add(profesor);
     }
 
+    /**
+     * He extraido el metodo en los for para que fuera mas entendible
+     */
     public void mostrarTodo() {
         System.out.println("CURSO: " + getNombre());
 
