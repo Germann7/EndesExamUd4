@@ -1,4 +1,4 @@
-public class Matricula {
+public class Matricula extends MatriculaSuperClase {
 
     private Alumno alumno;
     private Asignatura asignatura;
@@ -10,12 +10,6 @@ public class Matricula {
         this.setAsignatura(asignatura);
         this.setProfesor(profesor);
         this.setNota(nota);
-    }
-
-    public void mostrar() {
-        System.out.println(getAlumno().getNombre() + " - " +
-                getAsignatura().getNombre() + " - " +
-                getProfesor().getNombre() + " - Nota: " + getNota());
     }
 
     public Alumno getAlumno() {

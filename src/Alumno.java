@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 
-public class Alumno {
+public class Alumno{
 
     private String nombre;
     private int edad;
@@ -14,27 +14,6 @@ public class Alumno {
 
     public void matricular(Matricula m) {
         getMatriculas().add(m);
-    }
-
-    public void mostrarDatos() {
-        System.out.println("Alumno: " + getNombre());
-
-        for (Matricula m : getMatriculas()) {
-            System.out.println("Asignatura: " + m.getAsignatura().getNombre() +
-                    " Profesor: " + m.getProfesor().getNombre() +
-                    " Nota: " + m.getNota());
-        }
-    }
-
-    public double calcularMedia() {
-        double suma = 0;
-
-        for (Matricula m : getMatriculas()) {
-            suma += m.getNota();
-        }
-
-
-        return suma / getMatriculas().size();
     }
 
     public String getNombre() {

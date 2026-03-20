@@ -1,4 +1,4 @@
-public class Profesor {
+public class Profesor extends ProfesorSuperClase {
 
     private String nombre;
     private String especialidad;
@@ -6,10 +6,6 @@ public class Profesor {
     public Profesor(String nombre, String especialidad) {
         this.setNombre(nombre);
         this.setEspecialidad(especialidad);
-    }
-
-    public void mostrar() {
-        System.out.println("Profesor: " + getNombre() + " - " + getEspecialidad());
     }
 
     public String getNombre() {
